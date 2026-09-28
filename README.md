@@ -2,6 +2,12 @@
 
 QuotePilot AI is an autonomous quotation and customer-intake agent for service businesses. It was built for the **Global AI Hackathon Series with Qwen Cloud**, Track 4: **Autopilot Agent**.
 
+- **Hackathon submission (Devpost):** https://devpost.com/software/quotepilot-ai
+- **Demo video:** https://youtu.be/iVPJewtW9sY
+- **Portfolio case study:** https://talalkhawaja.com/projects/quotepilot-ai
+- **Team:** Talal Khawaja, Aqeela Urooj
+- **Live deployment status:** the Function Compute deployment described below returned HTTP 403 when checked on 2026-09-29, so use the demo video to see the full workflow.
+
 The application turns a customer request into structured requirements, clarification questions, a deterministic quote, an availability estimate, and a customer-ready email. It then stops at a mandatory human approval checkpoint before running simulated email and CRM tools.
 
 ## Problem
