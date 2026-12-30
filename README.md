@@ -4,7 +4,7 @@ QuotePilot AI is an autonomous quotation and customer-intake agent for service b
 
 - **Hackathon submission (Devpost):** https://devpost.com/software/quotepilot-ai
 - **Demo video:** https://youtu.be/iVPJewtW9sY
-- **Author:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/)
+- **Profile:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/)
 - **Team:** Talal Khawaja, Aqeela Urooj
 - **Live deployment status:** the Function Compute deployment described below returned HTTP 403 when checked on 2026-09-29, so use the demo video to see the full workflow.
 
